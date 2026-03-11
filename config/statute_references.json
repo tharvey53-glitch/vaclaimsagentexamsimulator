@@ -1,0 +1,60 @@
+{
+  "title_38_usc": {
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "General",
+        "description": "General provisions, definitions, and benefits",
+        "key_topics": ["Definitions", "General provisions", "Eligibility basics"]
+      },
+      {
+        "chapter": 11,
+        "title": "Compensation for Service-Connected Disability",
+        "description": "Disability compensation programs and rates",
+        "key_topics": ["Disability ratings", "Compensation schedules", "Service connection"]
+      },
+      {
+        "chapter": 13,
+        "title": "Dependency and Indemnity Compensation",
+        "description": "Benefits for survivors of deceased veterans",
+        "key_topics": ["DIC eligibility", "Survivor benefits", "Child benefits"]
+      },
+      {
+        "chapter": 15,
+        "title": "Pension for Non-Service-Connected Disability or Death",
+        "description": "Non-service-connected pension programs",
+        "key_topics": ["Pension eligibility", "Income limits", "Asset limits"]
+      },
+      {
+        "chapter": 51,
+        "title": "Claims, Effective Dates, and Payments",
+        "description": "Procedures for filing and processing claims",
+        "key_topics": ["Claim procedures", "Effective dates", "Payment procedures"]
+      },
+      {
+        "chapter": 53,
+        "title": "Special Provisions Relating to Claims Adjudication",
+        "description": "Special rules for claim processing",
+        "key_topics": ["Claim adjudication rules", "Evidence requirements"]
+      },
+      {
+        "chapter": 59,
+        "title": "Agents and Attorneys",
+        "description": "Rules for agents and attorneys representing claimants",
+        "key_topics": ["Agent fees", "Fee limitations", "Disciplinary procedures"]
+      },
+      {
+        "chapter": 71,
+        "title": "Awards",
+        "description": "Awards procedures and payments",
+        "key_topics": ["Award procedures", "Payment rules"]
+      },
+      {
+        "chapter": 72,
+        "title": "United States Court of Appeals for Veterans Claims",
+        "description": "Appeals and court procedures",
+        "key_topics": ["Appeals procedures", "Court jurisdiction"]
+      }
+    ]
+  }
+}
